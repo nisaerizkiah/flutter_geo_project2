@@ -12,4 +12,8 @@ jarak:
 3. Simpan hasilnya di distanceToPNB menggunakan setState.
 4. Tampilkan distanceToPNB di UI agar jaraknya ter-update secara real-time saat
 Anda bergerak
-## Hasil 
+
+## Hasil  
+Titik 1: Kampus poliwangi merupakan titik acuan, digunakan sebagai pusat perhitungan jarak.
+Titik 2: Lokasi rumah merupakan titik lokasi saat berpindah dari kampus. Hasil jarak ketika dari rumah kurang lebih ±16000 meter. Setiap kali posisi berubah akan menampilkan jarak yang ter update secara real-time.
+![hasil praktikum geolocation2](https://github.com/user-attachments/assets/769310dc-41c9-4ee1-9bd4-fc12857ddf99)
